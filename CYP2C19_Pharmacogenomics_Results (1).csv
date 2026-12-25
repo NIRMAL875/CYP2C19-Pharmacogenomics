@@ -1,0 +1,4 @@
+Profile,Genotypes,Diplotype candidates,Phenotype,Clopidogrel Interpretation,QC Status,Interpretation Status
+Profile_1,"G/G, G/G, C/C",*1/*1,Normal Metabolizer,Expected normal clopidogrel activation,Candidate identified,Provisional
+Profile_2,"G/A, G/G, C/C",*1/*2,Intermediate Metabolizer,Reduced clopidogrel activation,Candidate identified,Provisional
+Profile_3,"A/A, G/G, C/C",*2/*2,Poor Metabolizer,Significantly reduced clopidogrel activation,Candidate identified,Provisional
